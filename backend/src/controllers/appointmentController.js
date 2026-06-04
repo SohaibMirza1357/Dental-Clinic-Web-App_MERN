@@ -28,11 +28,7 @@ const createAppointment = async (req, res) => {
 
             await user.save();
 
-            // Send password via WhatsApp
-            //const sendWhatsApp = require('../utils/sendWhatsApp');
-
-            //const message = `Hello ${patientName}, your appointment is booked for ${appointmentDate}. Your login password is: ${generatedPassword}`;
-            //await sendWhatsApp(phone, message);
+        
         }
 
         // Create appointment linked to user (existing or new)
